@@ -126,11 +126,6 @@ const WORKS = {
     {
       thumb: "assets/立绘/suolue-11.webp",
       full: "assets/立绘/11.webp"
-    },
-    // 立绘-13
-    {
-      thumb: "assets/立绘/suolue-13.webp",
-      full: "assets/立绘/13.webp"
     }
   ],
   "插画": [
