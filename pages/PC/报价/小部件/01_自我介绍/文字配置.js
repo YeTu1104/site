@@ -4,11 +4,11 @@
    ========================================================= */
 window.WIDGET_TEXT = {
   "folder": {
-    "name": "LIVE 2D",
-    "nameSize": 60,
-    "hue": 254,
-    "saturation": 86,
-    "brightness": 115
+    "name": "LIVE 2D 模型定制",
+    "nameSize": 34,
+    "hue": 135,
+    "saturation": 100,
+    "brightness": 100
   },
   "pages": [
     {

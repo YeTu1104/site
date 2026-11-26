@@ -4,11 +4,11 @@
    ========================================================= */
 window.WIDGET_TEXT = {
   "folder": {
-    "name": "插画",
+    "name": "插图",
     "nameSize": 60,
-    "hue": 180,
-    "saturation": 149,
-    "brightness": 101
+    "hue": 0,
+    "saturation": 100,
+    "brightness": 100
   },
   "pages": [
     {

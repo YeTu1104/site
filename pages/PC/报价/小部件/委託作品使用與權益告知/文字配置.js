@@ -4,11 +4,11 @@
    ========================================================= */
 window.WIDGET_TEXT = {
   "folder": {
-    "name": "委託作品使用與權益告知",
-    "nameSize": 23,
-    "hue": 356,
+    "name": "授权说明",
+    "nameSize": 60,
+    "hue": 351,
     "saturation": 200,
-    "brightness": 99
+    "brightness": 95
   },
   "pages": [
     {

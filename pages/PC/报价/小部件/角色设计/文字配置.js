@@ -5,7 +5,10 @@
 window.WIDGET_TEXT = {
   "folder": {
     "name": "角色设计",
-    "nameSize": 60
+    "nameSize": 52,
+    "hue": 90,
+    "saturation": 82,
+    "brightness": 120
   },
   "pages": [
     {

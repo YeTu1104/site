@@ -126,6 +126,11 @@ const WORKS = {
     {
       thumb: "assets/立绘/suolue-11.webp",
       full: "assets/立绘/11.webp"
+    },
+    // 立绘-13
+    {
+      thumb: "assets/立绘/suolue-13.webp",
+      full: "assets/立绘/13.webp"
     }
   ],
   "插画": [
@@ -156,38 +161,38 @@ const WORKS = {
     },
     // 插画-06
     {
-      thumb: "assets/插画/suolue-06.webp",
-      full: "assets/插画/06.webp"
-    },
-    // 插画-07
-    {
       thumb: "assets/插画/suolue-07.webp",
       full: "assets/插画/07.webp"
     },
-    // 插画-08
+    // 插画-07
     {
       thumb: "assets/插画/suolue-08.webp",
       full: "assets/插画/08.webp"
     },
-    // 插画-09
+    // 插画-08
     {
       thumb: "assets/插画/suolue-09.webp",
       full: "assets/插画/09.webp"
     },
+    // 插画-09
+    {
+      thumb: "assets/插画/suolue-12.webp",
+      full: "assets/插画/12.webp"
+    },
     // 插画-10
+    {
+      thumb: "assets/插画/suolue-06.webp",
+      full: "assets/插画/06.webp"
+    },
+    // 插画-11
     {
       thumb: "assets/插画/suolue-10.webp",
       full: "assets/插画/10.webp"
     },
-    // 插画-11
+    // 插画-12
     {
       thumb: "assets/插画/suolue-11.webp",
       full: "assets/插画/11.webp"
-    },
-    // 插画-12
-    {
-      thumb: "assets/插画/suolue-12.webp",
-      full: "assets/插画/12.webp"
     },
     // 插画-13
     {

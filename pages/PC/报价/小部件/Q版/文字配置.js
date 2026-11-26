@@ -4,11 +4,11 @@
    ========================================================= */
 window.WIDGET_TEXT = {
   "folder": {
-    "name": "Q版",
-    "nameSize": 60,
-    "hue": 60,
-    "saturation": 100,
-    "brightness": 122
+    "name": "Q版&表情符号",
+    "nameSize": 40,
+    "hue": 315,
+    "saturation": 70,
+    "brightness": 106
   },
   "pages": [
     {
