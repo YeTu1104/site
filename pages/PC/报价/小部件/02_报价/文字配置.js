@@ -4,11 +4,11 @@
    ========================================================= */
 window.WIDGET_TEXT = {
   "folder": {
-    "name": "角色立绘",
-    "nameSize": 53,
-    "hue": 244,
-    "saturation": 44,
-    "brightness": 99
+    "name": "立绘",
+    "nameSize": 30,
+    "hue": 158,
+    "saturation": 167,
+    "brightness": 127
   },
   "pages": [
     {

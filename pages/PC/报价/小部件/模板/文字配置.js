@@ -5,9 +5,9 @@
 window.WIDGET_TEXT = {
   "folder": {
     "name": "YCH模板",
-    "nameSize": 53,
-    "hue": 135,
-    "saturation": 130,
+    "nameSize": 30,
+    "hue": 274,
+    "saturation": 73,
     "brightness": 100
   },
   "pages": [
@@ -176,10 +176,17 @@ window.WIDGET_TEXT = {
       "images": [
         {
           "src": "图片/@YE TU YCH2.gif",
-          "x": 42,
-          "y": 149,
-          "w": 331,
-          "h": 187
+          "x": 59,
+          "y": 77,
+          "w": 299,
+          "h": 168
+        },
+        {
+          "src": "图片/@YE TU YCH.gif",
+          "x": 58,
+          "y": 253,
+          "w": 299,
+          "h": 168
         }
       ]
     }

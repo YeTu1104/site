@@ -391,19 +391,49 @@
   var FOLDERS = [];
 
   /* 组装式加载：按 窗口配置.js 里的 PAGE_WIDGETS 顺序，
-     逐个读取 小部件/文件夹名/文字配置.js，文字和图片都不内嵌在本文件里 */
+     逐个读取 小部件/文件夹名/文字配置.js，文字和图片都不内嵌在本文件里。
+
+     清单里每一项可以是 "文件夹名"（旧写法），
+     也可以是 { dir:"文件夹名", name/nameSize/hue/saturation/brightness }。
+     名字和颜色以各小部件里的 文字配置.js 为准（那是你在工作台里看到的），
+     清单里的样式只是备份：当 文字配置.js 被更新内容时重写、folder 没了
+     （名字变回「文件名.txt」），才用清单里的值恢复，不会再被重置。
+     script 后面带 ?v=时间戳，避免浏览器拿旧缓存。 */
+  function widgetEntryDir(it) {
+    if (it && typeof it === 'object') { return it.dir ? String(it.dir) : ''; }
+    if (it == null) { return ''; }
+    return String(it);
+  }
+  function widgetEntryStyle(it) {
+    if (!it || typeof it !== 'object' || !it.dir) { return null; }
+    var o = {};
+    for (var k in it) { if (k !== 'dir' && it[k] != null) { o[k] = it[k]; } }
+    return o;
+  }
   function loadWidgetList(done) {
-    var dirs = window.PAGE_WIDGETS || [];
+    var list = window.PAGE_WIDGETS || [];
+    var stamp = '?v=' + new Date().getTime();
     var i = 0;
     function next() {
-      if (i >= dirs.length) { done(); return; }
-      var dir = dirs[i]; i++;
+      if (i >= list.length) { done(); return; }
+      var entry = list[i]; i++;
+      var dir = widgetEntryDir(entry);
+      if (!dir) { next(); return; }
+      var st = widgetEntryStyle(entry);
       var s = document.createElement('script');
-      s.src = '小部件/' + dir + '/文字配置.js';
+      s.src = '小部件/' + dir + '/文字配置.js' + stamp;
       s.onload = function () {
         if (window.WIDGET_TEXT) {
           var w = window.WIDGET_TEXT; window.WIDGET_TEXT = null;
-          var f = w.folder || {};
+          var f = {};
+          var wf = w.folder || null;
+          var cfgHasStyle = !!(wf && wf.name && String(wf.name) !== '文件名.txt');
+          if (st) {
+            for (var k2 in st) { if (st[k2] != null) { f[k2] = st[k2]; } }
+          }
+          if (cfgHasStyle) {
+            for (var k in wf) { if (wf[k] != null) { f[k] = wf[k]; } }
+          }
           f.pages = w.pages || [];
           f.dir = dir;
           FOLDERS.push(f);

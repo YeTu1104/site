@@ -4,16 +4,16 @@
    ========================================================= */
 window.WIDGET_TEXT = {
   "folder": {
-    "name": "角色设计",
-    "nameSize": 52,
-    "hue": 90,
-    "saturation": 82,
-    "brightness": 120
+    "name": "形象设计",
+    "nameSize": 30,
+    "hue": 209,
+    "saturation": 139,
+    "brightness": 110
   },
   "pages": [
     {
       "title": {
-        "text": "角色设计",
+        "text": "形象设计",
         "x": 64,
         "y": 130,
         "w": 309,
@@ -21,7 +21,7 @@ window.WIDGET_TEXT = {
         "size": 25
       },
       "body": {
-        "text": "75 USD\n与委托人交流合作完成角色设计。\n交付为一份三视图。\n若完整设计后委托进行LIVE 2D工作，LIVE2D费用打85折",
+        "text": "75 USD\n与委托人交流合作完成角色设计/服装设计。\n交付为一份三视图。\n",
         "x": 67,
         "y": 180,
         "w": 289,

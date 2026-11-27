@@ -4,11 +4,11 @@
    ========================================================= */
 window.WIDGET_TEXT = {
   "folder": {
-    "name": "授权说明",
-    "nameSize": 60,
-    "hue": 351,
+    "name": "使用與權益告知",
+    "nameSize": 30,
+    "hue": 346,
     "saturation": 200,
-    "brightness": 95
+    "brightness": 100
   },
   "pages": [
     {
