@@ -706,12 +706,37 @@
     </div>
     <!-- ===== 【第5轮新增】结束 ===== -->
 
-    <!-- ===== 【第6轮新增】开场黑屏遮罩：点开页面黑屏、两声敲门后从中间向两边渐隐 ===== -->
+    <!-- ===== 【第6轮新增】开场黑屏遮罩：点开页面黑屏，之后从中间向两边渐隐 ===== -->
+    <!-- ===== 【第7轮修改】黑幕上加了自我介绍对话框，逻辑在 wake.js 里 ===== -->
     <div id="intro-overlay" aria-hidden="true">
       <div class="intro-half intro-left"></div>
       <div class="intro-half intro-right"></div>
+
+      <!-- 开场对话框：左边头像框（待机→说话），右边白边对话框 -->
+      <div id="wake-stage">
+        <div id="wake-portrait">
+          <img id="wake-portrait-img" src="wake/idle.gif" alt="" draggable="false" />
+        </div>
+        <div id="wake-dialog">
+          <p id="wake-text" translate="no"></p>
+          <span id="wake-next" aria-hidden="true">▼</span>
+        </div>
+      </div>
+      <!-- 开场对话框结束 -->
     </div>
     <!-- ===== 【第6轮新增】结束 ===== -->
+
+    <!-- ===== 【第8轮新增】黑幕滑开后的屋里引导：同一个对话框，指着作品集 / 电脑桌 / 备忘板 ===== -->
+    <div id="guide-stage" aria-hidden="true" hidden>
+      <div id="guide-portrait">
+        <img id="guide-portrait-img" src="wake/talk.gif" alt="" draggable="false" />
+      </div>
+      <div id="guide-dialog">
+        <p id="guide-text" translate="no"></p>
+        <span id="guide-next" aria-hidden="true">▼</span>
+      </div>
+    </div>
+    <!-- ===== 【第8轮新增】结束 ===== -->
   </div>
 
   <!-- ===== 多语言切换：中文 / English / 日本語。用的是现成翻译插件 translate.js，配置在 i18n.js 里 ===== -->
@@ -720,6 +745,10 @@
   <!-- ===== 【第3轮新增】本地普通脚本加载交互内容；文件缺失时由内联逻辑提供默认内容 ===== -->
   <script src="interactions.js"></script>
   <!-- ===== 【第3轮新增】结束 ===== -->
+
+  <!-- ===== 【第7轮新增】开场对话框（自我介绍打字机）；文件缺失时黑幕退回自动滑开 ===== -->
+  <script src="wake.js"></script>
+  <!-- ===== 【第7轮新增】结束 ===== -->
   <script>
   (() => {
     "use strict";
@@ -899,18 +928,34 @@
       PC: "pages/PC/index.html",                      // 电脑桌 → 跳转网址
       art_1: "pages/portfolio/4/QBwID-I/index.html",  // 作品集 → 跳转网址
       boot_1: "pages/备忘/1/index.html",              // 备忘板 → 跳转网址
-      wyy_1: "https://www.youtube.com/watch?v=3gkSzjp-aoY"  // 歌单音乐网址（新标签打开）
+      wyy_1: "https://www.youtube.com/watch?v=dUThbdoat00"  // 歌单音乐网址（新标签打开）
     };
     // =========================================================
 
     // ===== 【第6轮新增】开场：黑色遮罩从中间向两边渐隐 =====
+    // ===== 【第7轮修改】改成先等人在对话框上点一下：打字 → 再点一下才滑开；
+    //      wake.js 没加载成功时退回第6轮的自动滑开，别把页面卡在黑屏 =====
     function runIntro() {
       const overlay = introOverlay;
       if (!overlay) return;
 
+      // 【第9轮】看过一遍的人（从作品集/电脑桌/备忘板返回、或者刷新）不再放开场，
+      // 直接把黑幕收掉，露出屋子；网址加 ?intro=1 可以强制重看。
+      if (window.YetuWake && typeof window.YetuWake.shouldSkip === "function"
+          && window.YetuWake.shouldSkip()) {
+        overlay.classList.add("is-hidden");
+        return;
+      }
+
       overlay.classList.remove("is-hidden", "is-revealing");
 
-      // 黑幕从中间向左右两侧滑开并淡出。
+      if (window.YetuWake && typeof window.YetuWake.begin === "function") {
+        if (window.YetuWake.begin(overlay)) {
+          return;
+        }
+      }
+
+      // 回退：黑幕从中间向左右两侧滑开并淡出。
       setTimeout(() => {
         overlay.classList.add("is-revealing");
       }, 250);
