@@ -26,7 +26,7 @@ window.WIDGET_TEXT = {
         "y": 199,
         "w": 303,
         "h": 229,
-        "size": 14
+        "size": 19
       },
       "images": []
     },
@@ -59,12 +59,12 @@ window.WIDGET_TEXT = {
         "size": 20
       },
       "body": {
-        "text": " 70 USD\n【交付包含】\nPSD文件\n简单分层\n部件分层\n2个贴图表情\n迷你小道具",
+        "text": "110 USD\n【交付包含】\n拆分整理好的PSD文件\n模型师可以直接使用\n2个贴图表情\n一个迷你小道具\n不包含角色设计",
         "x": 49,
         "y": 193,
         "w": 303,
         "h": 237,
-        "size": 15
+        "size": 18
       },
       "images": []
     },
