@@ -836,7 +836,7 @@ textarea {
 <script src="../../../ceshi/6/i18n.js" data-lang-pos="tl"></script>
 
 <script type="application/json" id="board-data">
-{"version":1,"assets":{"schedule":"","calendar":""},"canvasMinHeight":240,"notes":[{"id":"seed1","text":"目前暂无工作","color":"blue","u":null,"v":null,"z":1},{"id":"wb3jhfan","text":"近期直播计划：\n”月亮计划“三作随机直播","color":"green","u":null,"v":null,"z":2},{"id":"wbba0jsg","text":"庆祝VGEN蓝标！！\n11/30 前，全館 YCH 八折 —— 只限 VGen 下單。\n11/30 23:59（UTC+8）截止，每人最多 2 件。","color":"pink","u":null,"v":null,"z":3}],"polaroids":[{"u":0.8,"v":0.55,"z":10},{"u":0.52,"v":0.6,"z":10}]}
+{"version":1,"assets":{"schedule":"","calendar":""},"canvasMinHeight":240,"notes":[{"id":"seed1","text":"目前暂无工作","color":"blue","u":null,"v":null,"z":1},{"id":"wb3jhfan","text":"近期直播计划：\n”月亮计划“三作随机直播","color":"green","u":null,"v":null,"z":2}],"polaroids":[{"u":0.8,"v":0.55,"z":10},{"u":0.52,"v":0.6,"z":10}]}
 </script>
 
 <script>
@@ -861,7 +861,7 @@ textarea {
   // busy  = 忙碌日期，格子显示红色；free = 闲暇日期，格子显示绿色。
   // 数字 1~30 对应日历中的 1 号~30 号。
   const busyFree = {
-    busy: [],
+    busy: [24, 25, 30],
     free: []
   };
 
