@@ -24,10 +24,10 @@ window.PAGE_WIDGETS = [
   {
     "dir": "LIVE2D出道包",
     "name": "Vtuber 出道包",
-    "nameSize": 32,
-    "hue": 46,
-    "saturation": 131,
-    "brightness": 126
+    "nameSize": 42,
+    "hue": 280,
+    "saturation": 133,
+    "brightness": 93
   },
   {
     "dir": "02_报价",
