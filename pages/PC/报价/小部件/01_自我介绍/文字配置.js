@@ -78,7 +78,7 @@ window.WIDGET_TEXT = {
         "size": 20
       },
       "body": {
-        "text": "60 USD\n(外语进行图层备注困难，暂不接中文以外的委托)",
+        "text": "60 USD\n",
         "x": 61,
         "y": 199,
         "w": 292,

@@ -55,7 +55,7 @@ window.PAGE_WIDGETS = [
   },
   {
     "dir": "角色设计",
-    "name": "形象设计",
+    "name": "形象&服装设计",
     "nameSize": 30,
     "hue": 209,
     "saturation": 139,
