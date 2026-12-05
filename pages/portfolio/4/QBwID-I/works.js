@@ -43,9 +43,9 @@ const WORKS = {
     },
     // LIVE2D-04
     {
-      thumb: "assets/live2d/suolue-04.webp",
-      full: "assets/live2d/04.mp4",
-      note: "模型师：西豆籽"
+      thumb: "assets/live2d/suolue-08.webp",
+      full: "assets/live2d/08.mp4",
+      note: "模型师：鱼紫"
     },
     // LIVE2D-05
     {
@@ -61,8 +61,14 @@ const WORKS = {
     },
     // LIVE2D-07
     {
-      thumb: "assets/live2d/suolue-08.webp",
-      full: "assets/live2d/08.mp4",
+      thumb: "assets/live2d/suolue-04.webp",
+      full: "assets/live2d/04.mp4",
+      note: "模型师：西豆籽"
+    },
+    // LIVE2D-08
+    {
+      thumb: "assets/live2d/suolue-09.webp",
+      full: "assets/live2d/09.mp4",
       note: "模型师：南岸瑠花"
     }
   ],
@@ -290,28 +296,28 @@ const WORKS = {
   "角色设计": [
     // 角色设计-01
     {
-      thumb: "assets/角色设计/suolue-01.webp",
-      full: "assets/角色设计/01.webp"
+      thumb: "assets/角色设计/suolue-04.webp",
+      full: "assets/角色设计/04.webp"
     },
     // 角色设计-02
     {
-      thumb: "assets/角色设计/suolue-02.webp",
-      full: "assets/角色设计/02.webp"
+      thumb: "assets/角色设计/suolue-01.webp",
+      full: "assets/角色设计/01.webp"
     },
     // 角色设计-03
+    {
+      thumb: "assets/角色设计/suolue-13.webp",
+      full: "assets/角色设计/13.webp"
+    },
+    // 角色设计-04
     {
       thumb: "assets/角色设计/suolue-12.webp",
       full: "assets/角色设计/12.webp"
     },
-    // 角色设计-04
+    // 角色设计-05
     {
       thumb: "assets/角色设计/suolue-03.webp",
       full: "assets/角色设计/03.webp"
-    },
-    // 角色设计-05
-    {
-      thumb: "assets/角色设计/suolue-04.webp",
-      full: "assets/角色设计/04.webp"
     },
     // 角色设计-06
     {
@@ -320,30 +326,35 @@ const WORKS = {
     },
     // 角色设计-07
     {
+      thumb: "assets/角色设计/suolue-02.webp",
+      full: "assets/角色设计/02.webp"
+    },
+    // 角色设计-08
+    {
       thumb: "assets/角色设计/suolue-06.webp",
       full: "assets/角色设计/06.webp"
     },
-    // 角色设计-08
+    // 角色设计-09
     {
       thumb: "assets/角色设计/suolue-07.webp",
       full: "assets/角色设计/07.webp"
     },
-    // 角色设计-09
+    // 角色设计-10
     {
       thumb: "assets/角色设计/suolue-08.webp",
       full: "assets/角色设计/08.webp"
     },
-    // 角色设计-10
+    // 角色设计-11
     {
       thumb: "assets/角色设计/suolue-09.webp",
       full: "assets/角色设计/09.webp"
     },
-    // 角色设计-11
+    // 角色设计-12
     {
       thumb: "assets/角色设计/suolue-10.webp",
       full: "assets/角色设计/10.webp"
     },
-    // 角色设计-12
+    // 角色设计-13
     {
       thumb: "assets/角色设计/suolue-11.webp",
       full: "assets/角色设计/11.webp"
